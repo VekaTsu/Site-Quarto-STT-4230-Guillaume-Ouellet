@@ -1,40 +1,5 @@
 [
   {
-    "objectID": "declaration-ia.html",
-    "href": "declaration-ia.html",
-    "title": "Déclaration IA",
-    "section": "",
-    "text": "Indiquer ici les usages significatifs de l’IA générative qui ont influencé le texte, la structure, le code ou le design du site.\nPour chaque usage significatif:\n\noutil utilisé;\ntâche demandée;\néléments conservés;\nvérifications effectuées;\nmodifications apportées.\n\nSi aucun usage significatif n’a influencé le site, écrire:\n\nAucun usage significatif de l’IA générative n’a influencé le site remis."
-  },
-  {
-    "objectID": "parcours.html",
-    "href": "parcours.html",
-    "title": "Parcours et compétences",
-    "section": "",
-    "text": "J’étudie dans le baccalauréat en statistique à l’Université Laval depuis 2024. Ce programme m’amène à développer des compétences en analyse et traitement de données ainsi qu’en algorithmique. Il m’a aussi permis d’acquérir des compétences en programmation avec le logiciel R et Python. L’utilisation de GitHub m’est aussi possible.\nDécrire brièvement le parcours ou les intérêts professionnels."
-  },
-  {
-    "objectID": "parcours.html#parcours",
-    "href": "parcours.html#parcours",
-    "title": "Parcours et compétences",
-    "section": "",
-    "text": "J’étudie dans le baccalauréat en statistique à l’Université Laval depuis 2024. Ce programme m’amène à développer des compétences en analyse et traitement de données ainsi qu’en algorithmique. Il m’a aussi permis d’acquérir des compétences en programmation avec le logiciel R et Python. L’utilisation de GitHub m’est aussi possible.\nDécrire brièvement le parcours ou les intérêts professionnels."
-  },
-  {
-    "objectID": "parcours.html#compétences",
-    "href": "parcours.html#compétences",
-    "title": "Parcours et compétences",
-    "section": "Compétences",
-    "text": "Compétences\n\nR et tidyverse\nQuarto\nGitHub\nVisualisation de données\nAlgorithmique"
-  },
-  {
-    "objectID": "parcours.html#expériences-ou-formations",
-    "href": "parcours.html#expériences-ou-formations",
-    "title": "Parcours et compétences",
-    "section": "Expériences ou formations",
-    "text": "Expériences ou formations\nDans le contexte de mon cours d’analyse de données, j’ai eu à travailler sur un projet concernant les causes et les acteurs majeurs de l’augmentation des émissions de CO2 dans le monde, qui m’a permis de solidifier mes compétences en R ainsi qu’en modélisation prédictive. Un poster concernant notre analyse était à remettre :"
-  },
-  {
     "objectID": "realisations.html",
     "href": "realisations.html",
     "title": "Réalisations",
@@ -89,5 +54,40 @@
     "title": "Guillaume Ouellet",
     "section": "Liens",
     "text": "Liens\n\nGitHub: https://github.com/VekaTsu\nSite publié: https://VekaTsu.github.io/Site-Quarto-STT-4230-Guillaume-Ouellet/\nPortfolio public ou trace publique, si autorisé:"
+  },
+  {
+    "objectID": "declaration-ia.html",
+    "href": "declaration-ia.html",
+    "title": "Déclaration IA",
+    "section": "",
+    "text": "Indiquer ici les usages significatifs de l’IA générative qui ont influencé le texte, la structure, le code ou le design du site.\nPour chaque usage significatif:\n\noutil utilisé;\ntâche demandée;\néléments conservés;\nvérifications effectuées;\nmodifications apportées.\n\nSi aucun usage significatif n’a influencé le site, écrire:\n\nAucun usage significatif de l’IA générative n’a influencé le site remis."
+  },
+  {
+    "objectID": "parcours.html",
+    "href": "parcours.html",
+    "title": "Parcours et compétences",
+    "section": "",
+    "text": "J’étudie dans le baccalauréat en statistique à l’Université Laval depuis 2024. Ce programme m’amène à développer des compétences en analyse et traitement de données ainsi qu’en algorithmique. Il m’a aussi permis d’acquérir des compétences en programmation avec le logiciel R et Python. L’utilisation de GitHub m’est aussi possible.\nDécrire brièvement le parcours ou les intérêts professionnels."
+  },
+  {
+    "objectID": "parcours.html#parcours",
+    "href": "parcours.html#parcours",
+    "title": "Parcours et compétences",
+    "section": "",
+    "text": "J’étudie dans le baccalauréat en statistique à l’Université Laval depuis 2024. Ce programme m’amène à développer des compétences en analyse et traitement de données ainsi qu’en algorithmique. Il m’a aussi permis d’acquérir des compétences en programmation avec le logiciel R et Python. L’utilisation de GitHub m’est aussi possible.\nDécrire brièvement le parcours ou les intérêts professionnels."
+  },
+  {
+    "objectID": "parcours.html#compétences",
+    "href": "parcours.html#compétences",
+    "title": "Parcours et compétences",
+    "section": "Compétences",
+    "text": "Compétences\n\nR et tidyverse\nQuarto\nGitHub\nVisualisation de données\nAlgorithmique"
+  },
+  {
+    "objectID": "parcours.html#expériences-ou-formations",
+    "href": "parcours.html#expériences-ou-formations",
+    "title": "Parcours et compétences",
+    "section": "Expériences ou formations",
+    "text": "Expériences ou formations\nDans le contexte de mon cours d’analyse de données, j’ai eu à travailler sur un projet concernant les causes et les acteurs majeurs de l’augmentation des émissions de CO2 dans le monde, qui m’a permis de solidifier mes compétences en R ainsi qu’en modélisation prédictive. Un poster concernant notre analyse était à remettre :"
   }
 ]

@@ -1,0 +1,12 @@
+name: App_Projet
+title: App_Projet
+username: vekatsu
+account: vekatsu
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 18478921
+bundleId: 12896725
+url: https://vekatsu.shinyapps.io/App_Projet/
+version: 1
+asMultiple: FALSE
+asStatic: FALSE
