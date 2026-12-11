@@ -1,9 +1,9 @@
 ---
 title: "Réalisations"
-embed-resources: true
+embed-resources: false
 ---
 
-## Réalisation 1: trace du portfolio
+## Réalisation 1: trace du portfolio –+
 
 [**Contexte:**]{.underline} Cours STT-4230
 
