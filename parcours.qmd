@@ -21,11 +21,4 @@ Décrire brièvement le parcours ou les intérêts professionnels.
 
 Dans le contexte de mon cours d’analyse de données, j’ai eu à travailler sur un projet concernant les causes et les acteurs majeurs de l’augmentation des émissions de CO~2~ dans le monde, qui m’a permis de solidifier mes compétences en R ainsi qu’en modélisation prédictive. Un poster concernant notre analyse était à remettre :
 
-```{=html}
-<iframe
-  src="docs/equipe6_poster.pdf#view=FitH"
-  title="Affiche sur les émissions mondiales de CO₂"
-  data-external="1"
-  style="display: block; width: 100%; height: 900px; border: 0;">
-</iframe>
-```
+![](docs/equipe6_poster.pdf){fig-align="center" width="800" height="700"}
